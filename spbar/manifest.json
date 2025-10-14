@@ -1,7 +1,7 @@
 {
   "id": "simple-progress-bar",
   "name": "Simple Progress Bar",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "minAppVersion": "0.15.0",
   "description": "Render CodeBlock into a Simple Progress Bar.",
   "author": "8gudbits",

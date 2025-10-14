@@ -3,7 +3,7 @@ const { Plugin, parseYaml } = require("obsidian");
 class SimpleProgressBarPlugin extends Plugin {
   async onload() {
     this.registerMarkdownCodeBlockProcessor(
-      "spbar",
+      "simple-progress-bar",
       (source, element, context) => {
         let config;
         try {

@@ -12,10 +12,10 @@ Download this project, copy the `spbar` folder into your `.obsidian/plugins` dir
 
 # Usage
 
-Create a code block with the `spbar` tag and define your progress bar using YAML:
+Create a code block with the `simple-progress-bar` tag and define your progress bar using YAML:
 
 ````md
-```spbar
+```simple-progress-bar
 value: 45
 max: 100
 width: 100%
